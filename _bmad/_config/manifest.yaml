@@ -1,0 +1,14 @@
+installation:
+  version: 6.0.0-Beta.8
+  installDate: 2026-02-13T09:07:03.390Z
+  lastUpdated: 2026-02-13T09:07:03.390Z
+modules:
+  - name: core
+    version: 6.0.0-Beta.8
+    installDate: 2026-02-13T09:07:03.390Z
+    lastUpdated: 2026-02-13T09:07:03.390Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+ides:
+  - claude-code
